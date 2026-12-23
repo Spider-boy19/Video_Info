@@ -32,7 +32,3 @@ ipcMain.on('video:submit', (event, path)=>{
 
     });
 });
-ipcRenderer.on('video:durationAnalyzed', (event, duration)=>{
-        document.getElementById('results').textContent=`Video Duration: ${duration}`;
-    });
-    
