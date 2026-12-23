@@ -32,4 +32,7 @@
             console.log("Selected File: ", filePath);
         }
     })
+    ipcRenderer.on('video:durationAnalyzed', (event, duration)=>{
+        document.getElementById('results').textContent=`Video Duration: ${duration}`;
+    });
 </script>
